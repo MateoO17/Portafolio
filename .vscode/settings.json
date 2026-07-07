@@ -1,0 +1,12 @@
+{
+    "folder-color.pathColors": [
+        {
+            "folderPath": "NodeJS-Project\\Modelo-Cliente-Servidor\\",
+            "color": "foldercolorizer.color_00afd7"
+        },
+        {
+            "folderPath": "NodeJS-Project\\Servidor-Web\\",
+            "color": "foldercolorizer.color_5faf00"
+        }
+    ]
+}

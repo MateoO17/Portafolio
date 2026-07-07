@@ -1,0 +1,20 @@
+{
+  "name": "modelo-cliente-servidor",
+  "version": "1.0.0",
+  "description": "Se realiza un proyecto para probar los conocimientos adquiridos en el lenguaje mas preciso uso del modelo cliente servidor",
+  "keywords": [
+    "modelo",
+    "cliente",
+    "servidor"
+  ],
+  "license": "MIT",
+  "author": "Mateo Velasquez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.16.1"
+  }
+}
